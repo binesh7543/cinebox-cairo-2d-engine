@@ -16,6 +16,7 @@ FROM debian:bookworm-slim AS runtime
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libcairo2 \
+    libglib2.0-0 \
     libfontconfig1 \
     fonts-dejavu-core \
     ca-certificates \
